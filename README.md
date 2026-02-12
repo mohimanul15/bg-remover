@@ -82,7 +82,9 @@
 <div align="center">
   <img src="https://via.placeholder.com/600x400/1a1a1a/ffffff?text=Live+Demo+Preview" alt="Demo Preview" width="600"/>
   
-  **[View Live Demo](https://your-demo-link.vercel.app)** (Coming Soon)
+  **[View Live Demo](https://bg-remover.surge.sh)**
+
+  **[github Link](https://github.com/mohimanul15/bg-remover)**
 </div>
 
 ## 🚀 Quick Start
